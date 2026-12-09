@@ -3,7 +3,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=waibern&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218360757%3Fu%3Dc100ea16349d1ac899508b371e2676fdc66b0cb3%26v%3D4" alt="waibern hero visual" />
+  <img src="https://www.gitskins.m/api/section/hero?username=waibern&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218360757%3Fu%3Dc100ea16349d1ac899508b371e2676fdc66b0cb3%26v%3D4" alt="waibern hero visual" />
 </p>
 
 <h1>waibern</h1>
@@ -30,7 +30,7 @@
 ## Make something cool
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=waibern&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218360757%3Fu%3Dc100ea16349d1ac899508b371e2676fdc66b0cb3%26v%3D4" alt="waibern social visual" />
+  <img src="https://www.gitskins.com//section/social?username=waibern&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F218360757%3Fu%3Dc100ea16349d1ac899508b371e2676fdc66b0cb3%26v%3D4" alt="waibern social visual" />
 </p>
 
 <a href="https://github.com/waibern">GitHub</a>
