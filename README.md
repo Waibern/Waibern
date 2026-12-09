@@ -14,7 +14,7 @@
 > Building useful things using AI and learning in public.
 
 - 👥 **2** followers · **1** following
-## Case studies
+## Projects
 
 <table>
 <tr><td width="32%"><b><a href="https://github.com/Waibern/Portofolio">Portofolio</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 1 stars</sub></td></tr>
